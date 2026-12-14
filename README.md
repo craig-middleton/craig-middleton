@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Craig Middleton
 
-<!--
-**craig-middleton/craig-middleton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Python Developer & AI Agent Evaluation Specialist** based in **Scotland, UK** (Glasgow hybrid / UK-remote/ Global-remote).
 
-Here are some ideas to get you started:
+- **Background:** 4 years benchmarking frontier AI agent performance and comparing model outputs for defects (DataAnnotation, Mercor) + prior NHS Scotland technical support & clinical systems experience (2019–2022).
+- **Education:** PgDip in Advanced Computing (Internet of Things) & BSc Computing — University of the West of Scotland (UWS).
+- **Current Stack & Study Focus:** Python 3 (`pytest`, OOP, FastAPI, SQL via Hyperskill & PyCharm), Ubuntu Linux, Git/GitHub, and local LLMs via Ollama.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+1. Building deterministic **Python LLM/agent evaluation tools & backend services** with automated `pytest` suites.
+2. Modular **domain-driven software architecture** with clean dependency boundaries.
+
+### Connect- LinkedIn: [linkedin.com/in/craig1981middleton](https://www.linkedin.com/in/craig1981middleton/)
