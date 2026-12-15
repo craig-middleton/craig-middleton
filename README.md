@@ -1,6 +1,6 @@
 # Hi, I'm Craig Middleton
 
-**Junior Python Developer & AI Agent Evaluation Specialist** based in **Scotland, UK** (Glasgow hybrid / UK-remote/ Global-remote).
+**Junior Python Developer & AI Agent Model Tester** based in **Scotland, UK** (Glasgow hybrid / UK-remote/ Global-remote).
 
 - **Background:** 4 years benchmarking frontier AI agent performance and comparing model outputs for defects (DataAnnotation, Mercor) + prior NHS Scotland technical support & clinical systems experience (2019–2022).
 - **Education:** PgDip in Advanced Computing (Internet of Things) & BSc Computing — University of the West of Scotland (UWS).
