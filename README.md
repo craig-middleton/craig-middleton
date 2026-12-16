@@ -1,6 +1,6 @@
 # Craig Middleton
 
-**Junior Python Developer & AI Data Specialist** based in **Scotland, UK** (Ayrshire / Glasgow hybrid or UK-remote).
+**Junior Python Developer & AI Data Specialist** based in **Scotland, UK** (Ayrshire / Glasgow hybrid, UK/Global remote).
 
 - **Experience:** 4 years freelance as an AI Data Specialist covering RLHF evaluation, prompt engineering, safety and truthfulness checks, and peer quality assurance (DataAnnotation, 2023-Present; Mercor, 2026-Present), plus prior technical support and clinical systems roles with NHS Scotland (2019-2022).
 - **Education:** PgDip in Advanced Computing (Internet of Things) and BSc Computing from the University of the West of Scotland (UWS).
